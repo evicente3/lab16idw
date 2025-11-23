@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratorio 16 - JavaScript: Eventos y JSON</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Laboratorio 16 - JavaScript: Eventos y JSON</h1>
+
+    <div class="ejercicio" id="ejercicio3-4">
+        <h2>Cambiar contenido dinámicamente</h2>
+        <p id="texto-parrafo">Texto original</p>
+        <button id="btn-cambiar-texto">Cambiar texto</button>
+    </div>
+
+    <div class="ejercicio" id="ejercicio5">
+        <h2> Modo oscuro</h2>
+        <button id="btn-modo-oscuro">Activar modo oscuro</button>
+    </div>
+
+    <div class="ejercicio" id="ejercicio6">
+        <h2> Contador interactivo</h2>
+        <button id="btn-decrementar">-</button>
+        <span id="contador">0</span>
+        <button id="btn-incrementar">+</button>
+        <p id="mensaje-contador"></p>
+    </div>
+
+    <div class="ejercicio" id="ejercicio7">
+        <h2> Agregar y eliminar elementos de lista</h2>
+        <input type="text" id="input-elemento" placeholder="Nuevo elemento">
+        <button id="btn-agregar">Agregar</button>
+        <button id="btn-eliminar-ultimo">Eliminar último</button>
+        <ul id="lista-elementos"></ul>
+    </div>
+    <div class="ejercicio" id="ejercicio8">
+        <h2> Validar formulario</h2>
+        <form id="formulario-validacion">
+            <div>
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre">
+            </div>
+            <div>
+                <label for="correo">Correo:</label>
+                <input type="email" id="correo" name="correo">
+            </div>
+            <button type="submit">Enviar</button>
+        </form>
+    </div>
+    <div class="ejercicio" id="ejercicio9">
+        <h2> Galería con miniaturas</h2>
+        <div class="galeria">
+            <img id="imagen-principal" src="imagen.jpg" alt="Imagen principal" class="imagen-grande">
+            <div class="miniaturas">
+                <img src="imagen1.jpg" alt="Miniatura 1" class="miniatura">
+                <img src="imagen2.jpg" alt="Miniatura 2" class="miniatura">
+                <img src="imagen3.jpg" alt="Miniatura 3" class="miniatura">
+            </div>
+        </div>
+    </div>
+
+    <div class="ejercicio" id="ejercicio10">
+        <h2>: Tabla dinámica</h2>
+        <button id="btn-generar-tabla">Generar tabla</button>
+        <div id="tabla-productos"></div>
+    </div>
+
+    <div class="ejercicio" id="ejercicio11">
+        <h2>: Delegación de eventos</h2>
+        <ul id="lista-delegacion">
+            <li>Elemento 1</li>
+            <li>Elemento 2</li>
+            <li>Elemento 3</li>
+        </ul>
+    </div>
+
+    <div class="ejercicio" id="ejercicio12">
+        <h2>: Animación con DOM y CSS</h2>
+        <div class="cuadrado" id="cuadrado-animado"></div>
+        <button id="btn-mover">Mover</button>
+        <button id="btn-reiniciar">Reiniciar</button>
+    </div>
+
+    <div class="ejercicio" id="ejercicio13">
+        <h2>: CRUD de usuarios</h2>
+        <form id="formulario-usuario">
+            <div>
+                <label for="nombre-usuario">Nombre:</label>
+                <input type="text" id="nombre-usuario" required>
+            </div>
+            <div>
+                <label for="edad-usuario">Edad:</label>
+                <input type="number" id="edad-usuario" required>
+            </div>
+            <button type="submit">Agregar usuario</button>
+        </form>
+        <table id="tabla-usuarios">
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Edad</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+
+    <div class="ejercicio" id="ejercicio14">
+        <h2>: Objeto a JSON</h2>
+        <button id="btn-convertir-json">Convertir objeto a JSON</button>
+        <p id="resultado-json"></p>
+    </div>
+
+    <div class="ejercicio" id="ejercicio15">
+        <h2>: JSON a objeto</h2>
+        <button id="btn-convertir-objeto">Convertir JSON a objeto</button>
+        <p id="resultado-objeto"></p>
+    </div>
+
+    <div class="ejercicio" id="ejercicio16">
+        <h2>: Arreglo de productos</h2>
+        <button id="btn-mostrar-productos">Mostrar productos</button>
+        <ul id="lista-productos"></ul>
+    </div>
+    <div class="ejercicio" id="ejercicio17">
+        <h2>: localStorage</h2>
+        <button id="btn-guardar-local">Guardar en localStorage</button>
+        <button id="btn-recuperar-local">Recuperar de localStorage</button>
+        <div id="datos-usuario"></div>
+    </div>
+    <div class="ejercicio" id="ejercicio18">
+        <h2>: Tabla de libros</h2>
+        <button id="btn-mostrar-libros">Mostrar libros</button>
+        <div id="tabla-libros"></div>
+    </div>
+
+    <div class="ejercicio" id="ejercicio19">
+        <h2>: Modificar JSON</h2>
+        <button id="btn-modificar-json">Modificar JSON</button>
+        <p id="json-original"></p>
+        <p id="json-modificado"></p>
+    </div>
+
+    <div class="ejercicio" id="ejercicio20">
+        <h2>: Guardar datos de usuario</h2>
+        <input type="text" id="input-nombre-usuario" placeholder="Tu nombre">
+        <button id="btn-guardar-usuario">Guardar usuario</button>
+    </div>
+
+    <div class="ejercicio" id="ejercicio21">
+        <h2>: Lista de tareas</h2>
+        <button id="btn-mostrar-tareas">Mostrar tareas</button>
+        <ul id="lista-tareas"></ul>
+    </div>
+
+    <div class="ejercicio" id="ejercicio22">
+        <h2>: Simulador de perfil</h2>
+        <form id="formulario-perfil">
+            <div>
+                <label for="nombre-perfil">Nombre:</label>
+                <input type="text" id="nombre-perfil" required>
+            </div>
+            <div>
+                <label for="edad-perfil">Edad:</label>
+                <input type="number" id="edad-perfil" required>
+            </div>
+            <div>
+                <label for="pais-perfil">País:</label>
+                <input type="text" id="pais-perfil" required>
+            </div>
+            <button type="submit">Guardar perfil</button>
+        </form>
+        <div id="perfil-guardado"></div>
+    </div>
+
+    <script src="e3-4.js"></script>
+    <script src="e5.js"></script>
+    <script src="e6.js"></script>
+    <script src="e7.js"></script>
+    <script src="e8.js"></script>
+    <script src="e9.js"></script>
+    <script src="e10.js"></script>
+    <script src="e11.js"></script>
+    <script src="e12.js"></script>
+    <script src="e13.js"></script>
+    <script src="e14.js"></script>
+    <script src="e15.js"></script>
+    <script src="e16.js"></script>
+    <script src="e17.js"></script>
+    <script src="e18.js"></script>
+    <script src="e19.js"></script>
+    <script src="e20.js"></script>
+    <script src="e21.js"></script>
+    <script src="e22.js"></script>
+</body>
+</html>
